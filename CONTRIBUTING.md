@@ -1,6 +1,8 @@
-# Report issues and share feedback
+# Report an issue or ask a question
 
-Search existing issues before opening one. Write in English and remove credentials, customer data, and private repository contents from examples. [Existing issues](https://github.com/codegress-com/agent-plugins/issues)
+Use GitHub Issues to ask a question, report a problem, or suggest an improvement to Agent Plugins. Check existing issues before opening a new one. Add relevant details to an existing issue when it covers the same topic. [Search existing issues](https://github.com/codegress-com/agent-plugins/issues).
+
+Repository changes are made by `@vhrcgcom` only. Share feedback in Issues.
 
 | What you need | What to include |
 | --- | --- |
@@ -9,7 +11,3 @@ Search existing issues before opening one. Write in English and remove credentia
 | [Suggest an improvement](https://github.com/codegress-com/agent-plugins/issues/new?template=feature.yml) | The problem, the target clients, and what a better outcome would let you do |
 
 For security issues, follow the [security reporting instructions](SECURITY.md).
-
-## Maintainer workflow
-
-Start from `main` on a topic branch and open a pull request. Run `make verify` and record installation checks on any affected clients. Update the guides when installation or behavior changes. Wait for **Required CI** before squash-merging. See [development](docs/development.md) and the [engineering policy](policies/engineering.md).
