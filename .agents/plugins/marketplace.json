@@ -1,0 +1,19 @@
+{
+  "name": "codegress-agent-plugins",
+  "interface": {
+    "displayName": "Codegress Agent Plugins"
+  },
+  "plugins": [
+    {
+      "name": "repository-orientation",
+      "source": {
+        "source": "local",
+        "path": "./plugins/repository-orientation"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}

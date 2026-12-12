@@ -1,0 +1,10 @@
+name: Ask a question
+description: Get help choosing, installing, or using a plugin.
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you need help with?
+      description: Include the client, plugin, and documentation you already tried.
+    validations:
+      required: true

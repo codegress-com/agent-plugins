@@ -1,0 +1,16 @@
+{
+  "name": "repository-orientation",
+  "version": "0.1.0",
+  "description": "Get oriented in an unfamiliar code repository with a brief guide to its layout, workflows, and documented checks.",
+  "author": {
+    "name": "Codegress",
+    "url": "https://codegress.com"
+  },
+  "repository": "https://github.com/codegress-com/agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "repository orientation",
+    "codebase walkthrough",
+    "project onboarding"
+  ]
+}

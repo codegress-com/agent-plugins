@@ -1,0 +1,17 @@
+{
+  "name": "codegress-agent-plugins",
+  "owner": {
+    "name": "Codegress"
+  },
+  "metadata": {
+    "description": "Reusable plugins and agent skills from Codegress."
+  },
+  "plugins": [
+    {
+      "name": "repository-orientation",
+      "version": "0.1.0",
+      "description": "Get oriented in an unfamiliar code repository with a brief guide to its layout, workflows, and documented checks.",
+      "source": "./plugins/repository-orientation"
+    }
+  ]
+}

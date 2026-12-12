@@ -1,0 +1,30 @@
+name: Report a problem
+description: Report a marketplace, installation, or plugin problem.
+body:
+  - type: input
+    id: client
+    attributes:
+      label: Agent client, version, and operating system
+      placeholder: Claude Code 2.1.x on macOS
+    validations:
+      required: true
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin and version or marketplace ref
+      placeholder: repository-orientation 0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the installation method and any commands you ran. Remove secrets and customer data.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
