@@ -1,5 +1,5 @@
 {
   "name": "repository-orientation",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Get oriented in an unfamiliar code repository with a brief guide to its layout, workflows, and documented checks."
 }
