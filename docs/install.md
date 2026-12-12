@@ -2,7 +2,7 @@
 
 The examples use the **Repository Orientation** plugin. After installation, open a new session and ask the agent to use Repository Orientation to map the current repository. Each client chooses its own invocation syntax and permission model.
 
-Git-backed installs require read access to the private Codegress repository. If a client cannot fetch it, clone it with your GitHub credentials and use the local checkout where the client supports that option.
+Git-backed installs use the public Codegress repository. If a client cannot fetch it, clone the repository and use the local checkout where the client supports that option.
 
 ```sh
 git clone https://github.com/codegress-com/agent-plugins.git
@@ -28,7 +28,7 @@ Import the repository URL from the client's plugin marketplace settings when you
 
 ## Devin CLI
 
-Install the plugin subdirectory from GitHub with `devin plugins install 'codegress-com/agent-plugins#plugins/repository-orientation'`. For a private checkout on your machine, use `devin plugins install --local /path/to/agent-plugins/plugins/repository-orientation`. The plugin uses Devin's Claude manifest compatibility. [Devin plugins](https://docs.devin.ai/cli/extensibility/plugins/overview)
+Install the plugin subdirectory from GitHub with `devin plugins install 'codegress-com/agent-plugins#plugins/repository-orientation'`. For a local checkout, use `devin plugins install --local /path/to/agent-plugins/plugins/repository-orientation`. The plugin uses Devin's Claude manifest compatibility. [Devin plugins](https://docs.devin.ai/cli/extensibility/plugins/overview)
 
 ## Gemini CLI
 

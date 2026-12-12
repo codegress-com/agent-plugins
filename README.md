@@ -27,7 +27,7 @@ copilot plugin marketplace add codegress-com/agent-plugins
 copilot plugin install repository-orientation@codegress-agent-plugins
 ```
 
-You need read access to the private GitHub repository. Start a new agent session after installing and ask for a repository orientation.
+Start a new agent session after installing and ask for a repository orientation.
 
 See the [installation guide](docs/install.md) for VS Code, Cursor, Grok Build, Devin, Gemini CLI, Kiro, OpenCode, and other Agent Skills clients.
 
