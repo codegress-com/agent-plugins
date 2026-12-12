@@ -1,5 +1,7 @@
 # Develop and release plugins
 
+Maintainer reference for `@vhrcgcom`. Use the [feedback guide](../CONTRIBUTING.md) to report an issue or suggest a change.
+
 ## Set up local verification
 
 Use Python 3.11 and Make. Activate a virtual environment using the command for your shell. For a POSIX shell:

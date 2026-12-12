@@ -31,6 +31,6 @@ You need read access to the private GitHub repository. Start a new agent session
 
 See the [installation guide](docs/install.md) for VS Code, Cursor, Grok Build, Devin, Gemini CLI, Kiro, OpenCode, and other Agent Skills clients.
 
-## Contribute
+## Feedback
 
-Read the [contribution guide](CONTRIBUTING.md) to report an issue or suggest a plugin. The [development guide](docs/development.md) covers authoring, validation, and releases. This repository is licensed under the [MIT License](LICENSE).
+Use [GitHub Issues](CONTRIBUTING.md) to ask a question, report a problem, or suggest a plugin. This repository is licensed under the [MIT License](LICENSE).
