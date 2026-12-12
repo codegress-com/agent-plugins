@@ -4,7 +4,7 @@ A Git marketplace for reusable agent plugins and skills from Codegress. Each plu
 
 ## Install Repository Orientation
 
-Repository Orientation gives you a read-only walkthrough of a code repository, its entry points, and its documented setup and checks.
+[Repository Orientation](plugins/repository-orientation/README.md) gives you a read-only walkthrough of a code repository, its entry points, and its documented setup and checks.
 
 **Codex CLI**
 
